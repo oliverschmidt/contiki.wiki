@@ -198,7 +198,8 @@ into a new file, and deletes the two former files.
 
 === CFS Interface Extensions ===
 
-Coffee extends the CFS API with three functions that are shown in the table below. These functions are declared in <tt>cfs/cfs-coffee.h</tt>.
+Coffee extends the CFS API with three functions that are shown in the table below.
+These functions are declared in <tt>cfs/cfs-coffee.h</tt>.
 
 ; <code>int cfs_coffee_format(void)</code>
 : Format the storage area assigned to Coffee.  Used to create the initial empty filesystem.
@@ -246,7 +247,10 @@ logical contents of a file directly through the <tt>cfs_write()</tt> and
 maximum size that is defined in a number of platform-defined pages.
 
 [[files/coffee-structure.png]]
-File descriptors contain temporary information that is relevant to their holders only. The file descriptors have a N:1 relation with file structures, which contain cached metadata for specific files.
+
+File descriptors contain temporary information that is relevant to their holders only.
+The file descriptors have a N:1 relation with file structures, which contain cached
+metadata for specific files.
 
 When first opening a file after the system start, Coffee has to scan
 the storage device sequentially to find the right extent. Thus there
