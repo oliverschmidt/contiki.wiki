@@ -8,4 +8,4 @@ Contiki 2.x started out with more desktop programs than delivered today. The pri
 
 Contiki 2.x is generally maintained in the [GitHub Contiki OS repository](https://github.com/contiki-os/contiki). All changes from Oliver Schmidt are merged there.
 
-In the meantime Contiki development has moved on to the [GitHub Contiki-NG repository](contiki-ng/contiki-ng). Given that neither the IPv4 TCP/IP stack nor the GUI aren't relevant anymore it's reasonable that they have been dropped from that repository together with all desktop programs.
+In the meantime Contiki development has moved on to the [GitHub Contiki-NG repository](https://github.com/contiki-ng/contiki-ng/). Given that neither the IPv4 TCP/IP stack nor the GUI aren't relevant anymore it's reasonable that they have been dropped from that repository together with all desktop programs.
