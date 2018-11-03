@@ -19,7 +19,7 @@ Needs to be run once on every disk (image) in order to configure the Contiki TCP
 Text-based web browser with mouse support. Offers to exec **WGET.SYSTEM** for non-HTML content. Quits on `Ctrl`+`C`.
 
 * **WGET.SYSTEM**  
-Downloads content from a web server and saves it as file on the disk (image).
+Downloads content from a web server and saves it as file on the disk (image). If an [Uthernet II](http://www.a2retrosystems.com/products.htm) Ethernet card is used then [Wget65](https://github.com/cc65/ip65/wiki/Wget65) might be of interest.
 
 * **IRC.SYSTEM**  
 Bare bones [Internet Relay Chat](https://en.wikipedia.org/wiki/Internet_Relay_Chat) client. Quits on `Ctrl`+`C`.
