@@ -1,7 +1,11 @@
-Contiki OS for the ATARI (XL) comes in two formats.
+Contiki OS for the ATARI XL comes in two formats:
 
 * Three 130kB disk images with DOS 2.5 (**contiki-atari-1.atr**, **contiki-atari-2.atr** and **contiki-atari-3.atr**).
-* One 800kB disk image with MyDOS 4.53/4 (**contiki-atari-1.atr**).
+* One 800kB disk image with MyDOS 4.53/4 (**contiki-atari.atr**).
+
+All four disk images are contained in the [contiki-atari.zip](https://github.com/oliverschmidt/contiki/releases/download/3.0/contiki-atari.zip) file.
+
+Contiki OS for the ATARI XL supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface.
 
 By default an ATARI ST mouse is supported. By renaming an alternative mouse driver to **CONTIKI.MOU** a different mouse can be supported (**ATRXJOY.MOU** for a standard joystick, **ATRXAMI.MOU** for an Amiga mouse, **ATRXTRK.MOU** ATARI trakball and **ATRXTT.MOU** for an ATARI touch tablet).
 
@@ -16,10 +20,10 @@ Text-based web browser with mouse support. Offers to exec **WGET.COM** for non-H
 * **WGET.COM**  
 Downloads content from a web server and saves it as file on the disk (image).
 
-* **IRC.COM**
+* **IRC.COM**  
 Bare bones [Internet Relay Chat](https://en.wikipedia.org/wiki/Internet_Relay_Chat) client. Quits on `Ctrl`+`C`.
 
-* **WEBSERV.COM**
+* **WEBSERV.COM**  
 Web server for static web pages. Just place *.HTM, *.CSS, *.PNG, *.GIF and *.JPG files on the disk (image) to have them served.
 
 * **TELNETD.COM**  
