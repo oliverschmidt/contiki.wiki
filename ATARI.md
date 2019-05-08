@@ -1,6 +1,6 @@
 Contiki OS for the ATARI XL comes in two formats:
 
-* Five 130kB disk images with DOS 2.5 (**contiki-atari-1.atr** to **contiki-atari-5.atr**).
+* Five 130kB disk images with DOS 2.5 (**contiki-atari-1.atr** - **contiki-atari-5.atr**).
 * One 800kB disk image with MyDOS 4.53/4 (**contiki-atari.atr**).
 
 All six disk images are contained in the [contiki-atari.zip](https://github.com/oliverschmidt/contiki/releases/download/3.0/contiki-atari.zip) file.
@@ -11,7 +11,7 @@ By default an ATARI ST mouse is supported. By renaming an alternative mouse driv
 
 Programs:
 
-* **ETHCONFI.COM**
+* **ETHCONFI.COM**  
 Needs to be run once on every disk (image) in order to select the Ethernet cart/device (and PBI device ID) to use.
 
 * **IPCONFIG.COM**  
