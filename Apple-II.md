@@ -1,6 +1,6 @@
 Contiki OS for the enhanced Apple //e comes in two formats:
 
-* Three 140kB disk images (**contiki-apple2-1.dsk**, **contiki-apple2-2.dsk** and **contiki-apple2-3.dsk**).
+* Three 140kB disk images (**contiki-apple2-1.dsk** - **contiki-apple2-3.dsk**).
 * One 800kB disk image (**contiki-apple2.po**).
 
 All four disk images are contained in the [contiki-apple2.zip](https://github.com/oliverschmidt/contiki/releases/download/3.0/contiki-apple2.zip) file.
