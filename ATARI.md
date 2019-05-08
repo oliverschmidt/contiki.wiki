@@ -5,14 +5,14 @@ Contiki OS for the ATARI XL comes in two formats:
 
 All six disk images are contained in the [contiki-atari.zip](https://github.com/oliverschmidt/contiki/releases/download/3.0/contiki-atari.zip) file.
 
-Contiki OS for the ATARI XL supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet cart and the Dracarys Ethernet PBI device.
+Contiki OS for the ATARI XL supports the [Dragon Cart](https://www.atari8ethernet.com) and the [Dracarys](https://atariage.com/forums/topic/287376-preannouncement-dragon-cart-ii/) Ethernet devices.
 
 By default an ATARI ST mouse is supported. By renaming an alternative mouse driver to **CONTIKI.MOU** a different mouse can be supported (**ATRXJOY.MOU** for a standard joystick, **ATRXAMI.MOU** for an Amiga mouse, **ATRXTRK.MOU** ATARI trakball and **ATRXTT.MOU** for an ATARI touch tablet).
 
 Programs:
 
 * **ETHCONFI.COM**  
-Needs to be run once on every disk (image) in order to select the Ethernet cart/device (and PBI device ID) to use.
+Needs to be run once on every disk (image) in order to select the Ethernet device (and PBI device ID) to use.
 
 * **IPCONFIG.COM**  
 Needs to be run once on every disk (image) in order to configure the Contiki TCP/IP stack. Both manual configuration and automatic configuration via DHCP is possible. Use `Request IP Address` for the latter.
