@@ -3,7 +3,7 @@ Contiki OS for the enhanced Apple //e comes in two formats:
 * Three 140kB disk images (**contiki-apple2-1.dsk** - **contiki-apple2-3.dsk**).
 * One 800kB disk image (**contiki-apple2.po**).
 
-All four disk images are contained in the [contiki-apple2.zip](https://github.com/oliverschmidt/contiki/releases) file.
+All four disk images are contained in the [contiki-apple2.zip](https://github.com/oliverschmidt/contiki/releases/latest/download/contiki-apple2.zip) file.
 
 Contiki OS for the enhanced Apple //e supports supports the [Uthernet](https://web.archive.org/web/20150323031638/http://a2retrosystems.com/products.htm), the [LANceGS](https://web.archive.org/web/20010331001718/http://lancegs.a2central.com:80/) and the [Uthernet II](http://www.a2retrosystems.com/products.htm) Ethernet cards.
 
