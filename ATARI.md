@@ -3,7 +3,7 @@ Contiki OS for the ATARI XL comes in two formats:
 * Three 130kB disk images with DOS 2.5 (**contiki-atari-1.atr** - **contiki-atari-3.atr**).
 * One 800kB disk image with MyDOS 4.53/4 (**contiki-atari.atr**).
 
-All four disk images are contained in the [contiki-atari.zip](https://github.com/oliverschmidt/contiki/releases) file.
+All four disk images are contained in the [contiki-atari.zip](https://github.com/oliverschmidt/contiki/releases/latest/download/contiki-atari.zip) file.
 
 Contiki OS for the ATARI XL supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet device.
 
